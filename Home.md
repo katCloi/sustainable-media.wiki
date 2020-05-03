@@ -9,3 +9,4 @@ The objective of the module is to bring awareness to sustainable issues in New J
 # Description of the desired end product, and the part you will develop for this class.
 For this project, we would like our end product to be a functioning website for both journalists and members of the community. Residents will be able to log on and submit problems going on in their communities, while journalists will be able to access these submitted problems and write articles about them to post on the website. Soon after the articles are written, residents of the community will be able to read them and understand how the problem will be addressed. We hope to implement all these features this semester so that way it could possibly be integrated into the SR Hub website.
 
+# See our [Docs](https://github.com/katCloi/sustainable-media/tree/master/docs) folder for more information about each stage of our development
